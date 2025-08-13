@@ -1,0 +1,32 @@
+
+> @acme/shell@0.0.0 build
+> vite build
+
+[36mvite v5.4.19 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 112 modules transformed.
+../../node_modules/@module-federation/sdk/dist/index.cjs.cjs (644:77): Use of eval in "../../node_modules/@module-federation/sdk/dist/index.cjs.cjs" is strongly discouraged as it poses security risks and may cause issues with minification.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                                                                    [39m[1m[2m  0.48 kB[22m[1m[22m[2m │ gzip:  0.30 kB[22m
+[2mdist/[22m[35massets/index-C2En0syY.css                                                     [39m[1m[2m 11.94 kB[22m[1m[22m[2m │ gzip:  3.10 kB[22m
+[2mdist/[22m[36massets/virtualExposes-BIHI7g3E.js                                             [39m[1m[2m  0.03 kB[22m[1m[22m[2m │ gzip:  0.05 kB[22m
+[2mdist/[22m[36massets/_commonjsHelpers-CqkleIqs.js                                           [39m[1m[2m  0.12 kB[22m[1m[22m[2m │ gzip:  0.13 kB[22m
+[2mdist/[22m[36massets/hostInit-BNwq-lHF.js                                                   [39m[1m[2m  0.18 kB[22m[1m[22m[2m │ gzip:  0.16 kB[22m
+[2mdist/[22m[36massets/shell__loadShare__react_mf_2_router_mf_2_dom__loadShare__-K85X-G2I.js  [39m[1m[2m  0.32 kB[22m[1m[22m[2m │ gzip:  0.26 kB[22m
+[2mdist/[22m[36massets/shell__loadShare__react_mf_2_dom__loadShare__-B1kGGkX4.js              [39m[1m[2m  0.76 kB[22m[1m[22m[2m │ gzip:  0.52 kB[22m
+[2mdist/[22m[36massets/shell__loadShare__react__loadShare__-D5eub6VG.js                       [39m[1m[2m  0.77 kB[22m[1m[22m[2m │ gzip:  0.52 kB[22m
+[2mdist/[22m[36massets/jsx-runtime-B9hwrjsW.js                                                [39m[1m[2m  0.95 kB[22m[1m[22m[2m │ gzip:  0.59 kB[22m
+[2mdist/[22m[36massets/preload-helper-DfZQVC28.js                                             [39m[1m[2m  1.13 kB[22m[1m[22m[2m │ gzip:  0.65 kB[22m
+[2mdist/[22m[36massets/index-B-eXzDYd.js                                                      [39m[1m[2m  1.48 kB[22m[1m[22m[2m │ gzip:  0.73 kB[22m
+[2mdist/[22m[36massets/remoteEntry-dqOymZiE.js                                                [39m[1m[2m  2.66 kB[22m[1m[22m[2m │ gzip:  0.87 kB[22m
+[2mdist/[22m[36massets/index-sx2uOeHS.js                                                      [39m[1m[2m  3.27 kB[22m[1m[22m[2m │ gzip:  1.46 kB[22m
+[2mdist/[22m[36massets/index-DPXkJT9p.js                                                      [39m[1m[2m  6.22 kB[22m[1m[22m[2m │ gzip:  2.15 kB[22m
+[2mdist/[22m[36massets/index-EOeIS_7q.js                                                      [39m[1m[2m  7.16 kB[22m[1m[22m[2m │ gzip:  2.91 kB[22m
+[2mdist/[22m[36massets/Module-UypvM0T3.js                                                     [39m[1m[2m 15.69 kB[22m[1m[22m[2m │ gzip:  3.28 kB[22m
+[2mdist/[22m[36massets/Module-DuCC9sn_.js                                                     [39m[1m[2m 30.39 kB[22m[1m[22m[2m │ gzip:  6.19 kB[22m
+[2mdist/[22m[36massets/shell__mf_v__runtimeInit__mf_v__-DJeGgmAG.js                           [39m[1m[2m 71.64 kB[22m[1m[22m[2m │ gzip: 19.97 kB[22m
+[2mdist/[22m[36massets/index-DIClUZN4.js                                                      [39m[1m[2m 85.22 kB[22m[1m[22m[2m │ gzip: 27.99 kB[22m
+[2mdist/[22m[36massets/Module-C9rb4flu.js                                                     [39m[1m[2m 90.91 kB[22m[1m[22m[2m │ gzip: 24.03 kB[22m
+[2mdist/[22m[36massets/index-iodV26fR.js                                                      [39m[1m[2m134.40 kB[22m[1m[22m[2m │ gzip: 43.34 kB[22m
+[32m✓ built in 883ms[39m
